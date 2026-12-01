@@ -7,6 +7,19 @@ local ShipMovement = {}
 -- The physics step only reads from intent.
 -- ─────────────────────────────────────────
 
+-- Inércia de referência do giro manual (a da PP-2340, em volta do centro de
+-- massa). Qualquer nave com angularAcceleration = 1200 em data/ships.lua
+-- vira 180° em cerca de 1,3 s, como a PP-2340; o tamanho não pesa mais.
+local REFERENCE_INERTIA = 338
+
+-- Inércia em volta do centro de massa, o eixo em que a nave gira. O
+-- getInertia do Box2D mede em volta da origem local, que fica longe do
+-- centro nas naves desenhadas a partir de x = 0 (GHM-1, GMT-1).
+local function centerInertia(body)
+  local cx, cy = body:getLocalCenter()
+  return body:getInertia() - body:getMass() * (cx * cx + cy * cy)
+end
+
 -- helpers
 local function applyLinearDamping(body, mov)
   local vx, vy = body:getLinearVelocity()
@@ -121,7 +134,11 @@ local function applyIntent(ship, dt)
 
     body:applyTorque(appliedTorque)
   elseif intent.torque ~= 0 then
-    body:applyTorque(intent.torque * mov.angularAcceleration)
+    -- O torque cresce com a inércia, para `angularAcceleration` girar naves
+    -- grandes e pequenas no mesmo ritmo. A inércia de referência é a da
+    -- PP-2340, que mantém o giro de antes.
+    local inertiaScale = centerInertia(body) / REFERENCE_INERTIA
+    body:applyTorque(intent.torque * mov.angularAcceleration * inertiaScale)
   end
 
   -- Linear dampening (inertia dampeners)
