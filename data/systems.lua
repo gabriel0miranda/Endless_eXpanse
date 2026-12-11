@@ -181,23 +181,58 @@ return {
     },
     wormholes    = {
       { name = "To Flag's Peak", x=WEST.x, y=WEST.y, toSystem = 4},
-      --{ name = "To Breath", x=EAST.x, y=EAST.y, toSystem = 5},
+      --{ name = "To Breath", x=EAST.x, y=EAST.y, toSystem = 6},
     },
   },
-
+  [6] ={
+    name         = "Breath",
+    mapX         = 32,
+    mapY         = 654,
+    starX        = 0,
+    starY        = 0,
+    starMass     = 70000,
+    starColor    = {1,0.8,0.2,1},
+    population = {
+      weights = {
+        ["Hauler"] = 2.2,
+      },
+      categoryWeights = {
+        faction = { ["Ballestra"] = 0.2, ["Bhikku"] = 1.5},
+      },
+      variance = 20,
+    },
+    asteroidCount=60,
+    asteroidOres = {
+      {item="Silicon", min=0, max=4},
+      {item="Carbon", min=4,max=15},
+      {item="Water", min=3, max=8},
+      {item="Silver Ore", min=4, max=8},
+      {item="Gold Ore", min=1, max=3},
+    },
+    landables    = {
+      "Mini",
+      "Moni",
+      "Muni",
+    },
+    wormholes    = {
+      { name = "To Passage", x=WEST.x, y=WEST.y, toSystem = 5},
+      { name = "To Song", x=NORTH.x, y=NORTH.y, toSystem = 8},
+      { name = "To Bee Hive", x=SOUTH.x, y=SOUTH.y, toSystem = 9},
+      { name = "To The Eye", x=EAST.x, y=EAST.y, toSystem = 7},
+    },
+  },
   -- O Olho: o sistema mais próximo do núcleo, onde surgiram os Bhikkhus.
   -- Só o registro, para o mapa; o conteúdo vem depois.
-  [6] = {
+  [7] = {
     name         = "The Eye",
     mapX         = 42,
     mapY         = -28,
     starX        = 0,
     starY        = 0,
     starMass     = 80000,
-    starColor    = {1,1,1},
+    starColor    = {1,1,1,1},
     population = {
-      weights = {},
-      categoryWeights = {},
+      weights = {}, categoryWeights = {},
       variance = 20,
     },
     asteroidCount= 0,
@@ -205,4 +240,31 @@ return {
     landables    = {},
     wormholes    = {},
   },
+  [8] = {
+    name         = "Song",
+    mapX         = 42,
+    mapY         = -28,
+    starX        = 1000,
+    starY        = 3000,
+    starMass     = 80000,
+    starColor    = {0.9,0.3,0.1,1},
+    population = {
+      weights = {
+        ["Bhikku"] = 2.5
+      },
+      categoryWeights = {},
+      variance = 20,
+    },
+    asteroidCount= 5,
+    asteroidOres = {
+      {item="Carbon", min=3,max=10},
+      {item="Debris", min=4, max=10},
+      {item="Water", min=2, max=15},
+    },
+    landables    = {
+      "Sing",
+    },
+    wormholes    = {},
+  },
 }
+

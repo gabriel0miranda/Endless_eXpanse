@@ -182,4 +182,32 @@ return {
       },
     },
   },
+  ["BS Ashura"] = {
+    name    = "BS Ashura",
+    price   = 40000,
+    cargo   = 120,
+    bunks       = 4,  -- beliches para passageiros (data/missions.lua)
+    movement = { linearAcceleration=1200, strafeAcceleration=900, angularAcceleration=1500, linearDamping=0.6, angularDampingFactor=0.8 },
+    weapons = {[1] = "Predator Missile", [2] = "Vacuum Machinegun", [3] = "Photon Cannon", [4] = "Proximity Mine", [5] = "EMP"},
+    generatorPower = 1200,
+    shields     = {capacity=600,cooldown=0.6},
+    hull        = 550,
+    parts = {
+      {
+        -- corpo principal: simplificado de 9 para 8 vértices
+        points = {60,0, 20,10, 0,18, -30,10, -40,0, -30,-10, 0,-18, 20,-10},
+        color  = { 0.8, 0.5, 0.1, 1 },
+      },
+      {
+        -- asa direita
+        points = {0,18, 8,40, 0,45, -8,40},
+        color  = { 0.9, 0.3, 0.2, 1 },
+      },
+      {
+        -- asa esquerda
+        points = {0,-18, 8,-40, 0,-45, -8,-40},
+        color  = { 0.9, 0.3, 0.2, 1 },
+      },
+    },
+  },
 }

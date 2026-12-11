@@ -74,4 +74,12 @@ return {
   aggressive = false,
   baseDensity = 0.0001,
 },
+["Bhikku Dharma Protector"] = {
+  name = "Protetor do Dharma Bhikku",
+  description = "Mantenedores da paz no centro da galáxia.",
+  ship = "BS Ashura",
+  faction = "Bhikku",
+  aggressive = false,
+  baseDensity = 0.0002,
+},
 }

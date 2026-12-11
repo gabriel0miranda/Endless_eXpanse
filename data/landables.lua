@@ -243,4 +243,64 @@ return {
   stock = {},
   },
   },
+["Mini"] = {
+  name = "Mini",
+  description = "Um planeta minúsculo que divide o sistema de Breath com outros dois planetas igualmente minúsculos. Mini funciona como um relay de informações dessa área da galáxia.",
+  --x = -2000,
+  --y = 0,
+  orbitRadius = 1000,
+  orbitAngle  = 1,
+  orbitSpeed  = 0.04,
+  radius = 150,
+  type = "planet",
+  color = {0.3,0.4,0.2,1},
+  buttons = {
+    spaceport = { description = "O porto espacial é pequeno, de estrutura pragmática. Coordenadores de tráfego passam o dia gritando e discutindo com capitães a fim de manter as docas livres." },
+    bar       = { description = "O maior e único bar de Mini é uma taverna, onde pode-se beber, comer e dormir."},
+    trade     = {}
+  },
+  market = {
+  capacity = 10000,
+  industries = { ["Pilgrim Hub"] = 1},  -- data/industries.lua
+  stock = {},
+  },
+  },
+["Moni"] = {
+  name = "Moni",
+  description = "Moni é o maior dos planetas anões do sistem de Breath.",
+  --x = -2000,
+  --y = 0,
+  orbitRadius = 2000,
+  orbitAngle  = 1,
+  orbitSpeed  = 0.02,
+  radius = 150,
+  type = "planet",
+  color = {0.1,0.5,0.5,1},
+  buttons = {
+    spaceport = { description = "Os portos espaciais de Moni ficam em plataformas flutuantes no grande oceano calmo que cobre o planeta. O pouso é facilitado pelo sistema de captura de naves, que posiciona plataformas onde deseja-se pousar." },
+    bar       = { description = "Como a maioria das estruturas artificiais em Moni, os bares são submersos, protegidos da radiação e da atmosfera fina da superfície. Você sente como se fosse uma criatura em um aquário invertido."},
+    bank      = { description = "O Banco Galático se adaptou ao ambiente aquático de Moni por meio de agências móveis submarinas. É possível solicitar uma agência na sua localização utilizando o aplicatívo móvel do banco."},
+    trade     = {}
+  },
+  market = {
+  capacity = 20000,
+  industries = { ["Water Plant"] = 3, ["Sulfur Vents"] = 1},  -- data/industries.lua
+  stock = {},
+  },
+  },
+["Muni"] = {
+  name = "Muni",
+  description = "Muni é o menor planeta do sistem de Breath. A vida aqui é impossível, e o planetóide serve apenas como ponto turístico por conta de seus vulcões incrivelmente ativos.",
+  --x = -2000,
+  --y = 0,
+  orbitRadius = 2000,
+  orbitAngle  = 1,
+  orbitSpeed  = 0.02,
+  radius = 150,
+  type = "planet",
+  color = {0.9,0.1,0.0,1},
+  buttons = {
+    spaceport = { description = "Um pequeno porto espacial resiste aos intempéries da superfície de Muni, precisando ser reconstruído a cada dois anos por conta das erupções e terremotos." },
+  },
+  },
 }
