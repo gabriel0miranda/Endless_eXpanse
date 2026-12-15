@@ -237,7 +237,9 @@ return {
     },
     asteroidCount= 0,
     asteroidOres = {},
-    landables    = {},
+    landables    = {
+      "Sangha",
+    },
     wormholes    = {},
   },
   [8] = {
