@@ -267,7 +267,7 @@ return {
   },
 ["Moni"] = {
   name = "Moni",
-  description = "Moni é o maior dos planetas anões do sistem de Breath.",
+  description = "Moni é o maior dos planetas anões do sistema de Breath.",
   --x = -2000,
   --y = 0,
   orbitRadius = 2000,
@@ -279,7 +279,7 @@ return {
   buttons = {
     spaceport = { description = "Os portos espaciais de Moni ficam em plataformas flutuantes no grande oceano calmo que cobre o planeta. O pouso é facilitado pelo sistema de captura de naves, que posiciona plataformas onde deseja-se pousar." },
     bar       = { description = "Como a maioria das estruturas artificiais em Moni, os bares são submersos, protegidos da radiação e da atmosfera fina da superfície. Você sente como se fosse uma criatura em um aquário invertido."},
-    bank      = { description = "O Banco Galático se adaptou ao ambiente aquático de Moni por meio de agências móveis submarinas. É possível solicitar uma agência na sua localização utilizando o aplicatívo móvel do banco."},
+    bank      = { description = "O Banco Galático se adaptou ao ambiente aquático de Moni por meio de agências móveis submarinas. É possível solicitar uma agência na sua localização utilizando o aplicativo móvel do banco."},
     trade     = {}
   },
   market = {
@@ -290,23 +290,23 @@ return {
   },
 ["Muni"] = {
   name = "Muni",
-  description = "Muni é o menor planeta do sistem de Breath. A vida aqui é impossível, e o planetóide serve apenas como ponto turístico por conta de seus vulcões incrivelmente ativos.",
+  description = "Muni é o menor planeta do sistema de Breath. A vida aqui é impossível, e o planetóide serve apenas como ponto turístico por conta de seus vulcões incrivelmente ativos.",
   --x = -2000,
   --y = 0,
-  orbitRadius = 2000,
+  orbitRadius = 3000,
   orbitAngle  = 1,
-  orbitSpeed  = 0.02,
+  orbitSpeed  = 0.015,
   radius = 150,
   type = "planet",
   color = {0.9,0.1,0.0,1},
   buttons = {
-    spaceport = { description = "Um pequeno porto espacial resiste aos intempéries da superfície de Muni, precisando ser reconstruído a cada dois anos por conta das erupções e terremotos." },
+    spaceport = { description = "Um pequeno porto espacial resiste às intempéries da superfície de Muni, precisando ser reconstruído a cada dois anos por conta das erupções e terremotos." },
   },
   },
 
 ["Sangha"] = {
   name = "Sangha",
-  description = "A Sangha da atualidade não é a mesma que deu a luz aos Bhikkhus, o planeta original foi destruído pela movimentação errática e imprevisível do sistema estelar de três estrelas. Depois de se espalharem pela galáxia os Bhikkhus retornaram ao Olho e reconstruíram seu planeta natal na forma de uma gigantesca fortaleza de metal derretido, fora da influência destrutiva das três estrelas no centro do sistema.",
+  description = "A Sangha da atualidade não é a mesma que deu à luz os Bhikkhus, o planeta original foi destruído pela movimentação errática e imprevisível do sistema estelar de três estrelas. Depois de se espalharem pela galáxia os Bhikkhus retornaram ao Olho e reconstruíram seu planeta natal na forma de uma gigantesca fortaleza de metal derretido, fora da influência destrutiva das três estrelas no centro do sistema.",
   --x = -2000,
   --y = 0,
   orbitRadius = 6000,
@@ -328,7 +328,7 @@ return {
   },
   market = {
     capacity = 30000,
-    industries = { ["Water Plant"] = 1, ["Phosporus Extractor"] = 2, ["Steel Mill"] = 1, ["Solar Array"] = 1, ["Smelter"] = 1, ["Pilgrim Hub"] = 3},  -- data/industries.lua
+    industries = { ["Water Plant"] = 1, ["Phosphorus Extractor"] = 2, ["Steel Mill"] = 1, ["Solar Array"] = 1, ["Smelter"] = 1, ["Pilgrim Hub"] = 3},  -- data/industries.lua
     stock = {},
   },
 },
@@ -346,7 +346,7 @@ return {
   color = {0.6,0.7,0.2,1},
   buttons = {
     spaceport = { description = "Sing tem apenas um porto espacial, mas é um dos maiores de toda a galáxia. As docas e áreas de pouso são separadas da área de espera e convivência, que está sempre enfeitada com alguma instalação artística local." },
-    bar = { description = "Sing possui diversos bares, repletos de dança e música, além da usual bebida e comida. Muitas vezes a animação dos bares se extendem às ruas, o que faz alguns pontos da cidade parecerem estar sempre passando por algum período comemorativo."},
+    bar = { description = "Sing possui diversos bares, repletos de dança e música, além da usual bebida e comida. Muitas vezes a animação dos bares se estendem às ruas, o que faz alguns pontos da cidade parecerem estar sempre passando por algum período comemorativo."},
     trade = {},
   },
   market = {

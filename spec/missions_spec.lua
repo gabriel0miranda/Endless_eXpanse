@@ -152,8 +152,10 @@ describe("Missões", function()
     assert.is_true(Missions.startStory("reach_eye"))
     assert.is_false(Missions.startStory("reach_eye"))
     assert.is_nil(Missions.abandon(Missions.active()[1].id))
-    assert.are.same({}, Missions.onSystemEntered(4))
-    local msgs = Missions.onSystemEntered(6)
+    local eye = config.MissionData.story.reach_eye.system
+    assert.are.equal("The Eye", config.Systems[eye].name)
+    assert.are.same({}, Missions.onSystemEntered(6))  -- Breath, vizinho do Olho
+    local msgs = Missions.onSystemEntered(eye)
     assert.are.equal("Missão cumprida", msgs[1].speaker)
     assert.is_false(Missions.startStory("reach_eye"))
   end)

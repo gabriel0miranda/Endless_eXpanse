@@ -181,13 +181,14 @@ return {
     },
     wormholes    = {
       { name = "To Flag's Peak", x=WEST.x, y=WEST.y, toSystem = 4},
-      --{ name = "To Breath", x=EAST.x, y=EAST.y, toSystem = 6},
+      { name = "To Breath", x=EAST.x, y=EAST.y, toSystem = 6},
     },
   },
   [6] ={
     name         = "Breath",
-    mapX         = 32,
-    mapY         = 654,
+    -- A leste de Passage, no braço dos Noobi, a caminho do núcleo
+    mapX         = 215,
+    mapY         = 517,
     starX        = 0,
     starY        = 0,
     starMass     = 70000,
@@ -217,12 +218,14 @@ return {
     wormholes    = {
       { name = "To Passage", x=WEST.x, y=WEST.y, toSystem = 5},
       { name = "To Song", x=NORTH.x, y=NORTH.y, toSystem = 8},
-      { name = "To Bee Hive", x=SOUTH.x, y=SOUTH.y, toSystem = 9},
+      -- Bee Hive (sistema 9) ainda não existe; descomentar quando for criado
+      --{ name = "To Bee Hive", x=SOUTH.x, y=SOUTH.y, toSystem = 9},
       { name = "To The Eye", x=EAST.x, y=EAST.y, toSystem = 7},
     },
   },
   -- O Olho: o sistema mais próximo do núcleo, onde surgiram os Bhikkhus.
-  -- Só o registro, para o mapa; o conteúdo vem depois.
+  -- O id 7 é usado em data/starts.lua (known_systems do Peregrino Perdido) e
+  -- em data/missions.lua (missão "Chegar ao Olho").
   [7] = {
     name         = "The Eye",
     mapX         = 42,
@@ -240,21 +243,24 @@ return {
     landables    = {
       "Sangha",
     },
-    wormholes    = {},
+    wormholes    = {
+      { name = "To Breath", x=WEST.x, y=WEST.y, toSystem = 6},
+    },
   },
   [8] = {
     name         = "Song",
-    mapX         = 42,
-    mapY         = -28,
+    -- Ao norte de Breath, seguindo o braço para o núcleo
+    mapX         = 346,
+    mapY         = 288,
     starX        = 1000,
     starY        = 3000,
     starMass     = 80000,
     starColor    = {0.9,0.3,0.1,1},
     population = {
-      weights = {
-        ["Bhikku"] = 2.5
+      weights = {},
+      categoryWeights = {
+        faction = { ["Bhikku"] = 2.5 },
       },
-      categoryWeights = {},
       variance = 20,
     },
     asteroidCount= 5,
@@ -266,7 +272,9 @@ return {
     landables    = {
       "Sing",
     },
-    wormholes    = {},
+    wormholes    = {
+      { name = "To Breath", x=SOUTH.x, y=SOUTH.y, toSystem = 6},
+    },
   },
 }
 

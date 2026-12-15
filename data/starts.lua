@@ -63,7 +63,7 @@ return {
   starting_place = "Lilium",
   -- Sistemas que aparecem no mapa da galáxia desde o início, sem visita
   -- (o Olho, que o irmão Jiko deixou marcado no mapa da nave)
-  known_systems = { 6 },
+  known_systems = { 7 },
 -- Se não tiver starting place
 -- x = 400,
 -- y = 300,
