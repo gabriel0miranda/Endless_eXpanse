@@ -235,7 +235,7 @@ return {
     starMass     = 80000,
     starColor    = {1,1,1,1},
     population = {
-      weights = {}, categoryWeights = {["Bhikku"] = 2},
+      weights = {}, categoryWeights = { faction = { ["Bhikku"] = 2 } },
       variance = 20,
     },
     asteroidCount= 0,

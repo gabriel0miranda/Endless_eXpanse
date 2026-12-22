@@ -46,8 +46,8 @@ describe("Missões", function()
   end)
 
   it("usa a facção de maior peso do sistema como contratante", function()
-    assert.are.equal("Bhikku", Missions.landableFaction(5, "Lilium"))
-    assert.are.equal("Ballestra", Missions.landableFaction(4, "Flutura"))
+    assert.are.equal("Lilian", Missions.landableFaction(5, "Lilium"))
+    assert.are.equal("Fluturian", Missions.landableFaction(4, "Flutura"))
   end)
 
   it("gera ofertas completas e as mantém até o fim do período", function()

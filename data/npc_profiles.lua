@@ -108,7 +108,7 @@ return {
 },
 ["Sing Circus Ship"] = {
   name = "Nave Circense de Sing",
-  description = "Uma nave estranha e engraçada que viaja pelos sistemas espalhando entreterimento do planeta Sing. O grande 'circo voador' se atraca a estações e pousa em planetas para se apresentar, e sempre está aberto enquanto voa para uma visitação às atrações automatizadas, como a casa assombrada e a montanha russa em zero G.",
+  description = "Uma nave estranha e engraçada que viaja pelos sistemas espalhando entretenimento do planeta Sing. O grande 'circo voador' se atraca a estações e pousa em planetas para se apresentar, e sempre está aberto enquanto voa para uma visitação às atrações automatizadas, como a casa assombrada e a montanha russa em zero G.",
   ship = "Sing Circus Ship", -- nave nova, de design octagonal, com vértices protuberantes, semelhante a um circo visto de cima. As cores das fatias do octagono devem alternar entre branco, vermelho e amarelo
   faction = "Sing",
   aggressive = false,
