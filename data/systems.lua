@@ -124,7 +124,7 @@ return {
         ["Pirate"] = 1.5
       },
       categoryWeights = {
-        faction = { ["Ballestra"] = 1.5 },
+        faction = { ["Ballestra"] = 1.5 , ["Fluturian"] = 2 },
       },
       variance = 50,
     },
@@ -163,7 +163,7 @@ return {
         ["Taxi"] = 2.2,
       },
       categoryWeights = {
-        faction = { ["Ballestra"] = 0.5, ["Bhikku"] = 1.0},
+        faction = { ["Ballestra"] = 0.5, ["Bhikku"] = 1.0, ["Lilian"] = 1.5},
       },
       variance = 50,
     },
@@ -235,7 +235,7 @@ return {
     starMass     = 80000,
     starColor    = {1,1,1,1},
     population = {
-      weights = {}, categoryWeights = {},
+      weights = {}, categoryWeights = {["Bhikku"] = 2},
       variance = 20,
     },
     asteroidCount= 0,
@@ -259,7 +259,7 @@ return {
     population = {
       weights = {},
       categoryWeights = {
-        faction = { ["Bhikku"] = 2.5 },
+        faction = { ["Bhikku"] = 2.5, ["Sing"] = 1},
       },
       variance = 20,
     },

@@ -82,4 +82,44 @@ return {
   aggressive = false,
   baseDensity = 0.0002,
 },
+["Fluturian Belt Cruise"] = {
+  name = "Cruzeiro de Cinturão Fluturiano",
+  description = "Um cruzeiro luxuoso que oferece tours pelos cinturões de asteróides.",
+  ship = "YS LTV-101", -- nave semelhante a O-lopa LTV-1, porém de cor mais clara (com faixas cinza nas laterais) e significativamente maior
+  faction = "Fluturian",
+  aggressive = false,
+  baseDensity = 0.0002,
+},
+["Lilian Hospitaller"] = {
+  name = "Hospitaleiro Liriano",
+  description = "Protetores dos feridos e desabilitados, prestam auxílio e proteção àqueles que peregrinam nas proximidades da Passagem.",
+  ship = "LL Knight M", -- nave semelhante à NN-Interceptor, porém levemente maior na traseira e de cor branca, com detalhes vermelhos
+  faction = "Lilian",
+  aggressive = false,
+  baseDensity = 0.0002,
+},
+["Lilian Guard"] = {
+  name = "Guarda Liriano",
+  description = "Patrulham e guardam o sistema liriano e suas redondezas.",
+  ship = "LL Knight G", -- nave nova, de design grosso, semelhante a cabeça de um touro visto de frente, com duas asas em formato de chifres apontadas para frente
+  faction = "Lilian",
+  aggressive = false,
+  baseDensity = 0.0002,
+},
+["Sing Circus Ship"] = {
+  name = "Nave Circense de Sing",
+  description = "Uma nave estranha e engraçada que viaja pelos sistemas espalhando entreterimento do planeta Sing. O grande 'circo voador' se atraca a estações e pousa em planetas para se apresentar, e sempre está aberto enquanto voa para uma visitação às atrações automatizadas, como a casa assombrada e a montanha russa em zero G.",
+  ship = "Sing Circus Ship", -- nave nova, de design octagonal, com vértices protuberantes, semelhante a um circo visto de cima. As cores das fatias do octagono devem alternar entre branco, vermelho e amarelo
+  faction = "Sing",
+  aggressive = false,
+  baseDensity = 0.0001,
+},
+["Sing Fun Police"] = {
+  name = "Polícia da Diversão Sing",
+  description = "Protetores do sistema Song, o nome curioso se dá pelo fato da maioria dos conscritos na guarda serem, nas horas vagas, artistas e humoristas.",
+  ship = "Sing XF", -- nave semelhante à BS Ashura, mas com padrão de cores azul e verde
+  faction = "Sing",
+  aggressive = false,
+  baseDensity = 0.0005,
+},
 }

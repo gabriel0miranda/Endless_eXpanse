@@ -350,7 +350,7 @@ return {
     trade = {},
   },
   market = {
-    capacity = 20000,
+    capacity = 40000,
     industries = { ["Luxury Colony"] = 2, ["Pilgrim Hub"] = 1, ["Textile Mill"] = 1, ["Cocaine Lab"] = 1, ["Hemp Greenhouse"] = 3},  -- data/industries.lua
     stock = {},
   },
