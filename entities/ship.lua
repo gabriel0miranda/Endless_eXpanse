@@ -10,7 +10,6 @@ return function(x, y, owner, flagShip, name, type, landedAt, weapons, cargo)
   for _, part in ipairs(def.parts) do
     local shape   = love.physics.newPolygonShape(unpack(part.points))
     local fixture = love.physics.newFixture(body, shape)
-    fixture:setUserData(name)
     fixtures[#fixtures + 1] = { fixture = fixture, shape = shape, color = part.color }
   end
 
@@ -44,6 +43,8 @@ return function(x, y, owner, flagShip, name, type, landedAt, weapons, cargo)
     isFlagShip       = flagShip or nil,
     landedAt         = landedAt,
   })
-  fixtures[1].fixture:setUserData(entity)
+  -- Toda parte aponta para a entidade: lasers, feixes e colisões leem o
+  -- user data da fixture atingida, que pode ser qualquer parte da nave.
+  for _, part in ipairs(fixtures) do part.fixture:setUserData(entity) end
   return entity
 end
