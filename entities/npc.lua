@@ -78,7 +78,9 @@ return function (populationConfig)
             name = npcType,
             id = id,
             ai = config.AIComponent(profile.faction, profile.aggressive),
-            ship = config.ShipEntity(x, y, id, false, shipType, shipType, nil, def.weapons, cargo())
+            -- A nave leva o nome do perfil (ex.: "Fretista"), que aparece no
+            -- mapa, no alvo do HUD e na busca. Nomes próprios virão depois.
+            ship = config.ShipEntity(x, y, id, false, profile.name or npcType, shipType, nil, def.weapons, cargo())
           })
         end
       end
