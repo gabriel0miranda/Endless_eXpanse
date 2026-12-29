@@ -87,7 +87,7 @@ return {
       title     = "Chegar ao Olho",
       text      = "O irmão Jiko espera por você no Olho, o sistema mais próximo do núcleo da galáxia.",
       objective = "reach",
-      system    = 6,
+      system    = 7,
       reward    = 0,
     },
   },

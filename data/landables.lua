@@ -243,4 +243,116 @@ return {
   stock = {},
   },
   },
+["Mini"] = {
+  name = "Mini",
+  description = "Um planeta minúsculo que divide o sistema de Breath com outros dois planetas igualmente minúsculos. Mini funciona como um relay de informações dessa área da galáxia.",
+  --x = -2000,
+  --y = 0,
+  orbitRadius = 1000,
+  orbitAngle  = 1,
+  orbitSpeed  = 0.04,
+  radius = 150,
+  type = "planet",
+  color = {0.3,0.4,0.2,1},
+  buttons = {
+    spaceport = { description = "O porto espacial é pequeno, de estrutura pragmática. Coordenadores de tráfego passam o dia gritando e discutindo com capitães a fim de manter as docas livres." },
+    bar       = { description = "O maior e único bar de Mini é uma taverna, onde pode-se beber, comer e dormir."},
+    trade     = {}
+  },
+  market = {
+  capacity = 10000,
+  industries = { ["Pilgrim Hub"] = 1},  -- data/industries.lua
+  stock = {},
+  },
+  },
+["Moni"] = {
+  name = "Moni",
+  description = "Moni é o maior dos planetas anões do sistema de Breath.",
+  --x = -2000,
+  --y = 0,
+  orbitRadius = 2000,
+  orbitAngle  = 1,
+  orbitSpeed  = 0.02,
+  radius = 150,
+  type = "planet",
+  color = {0.1,0.5,0.5,1},
+  buttons = {
+    spaceport = { description = "Os portos espaciais de Moni ficam em plataformas flutuantes no grande oceano calmo que cobre o planeta. O pouso é facilitado pelo sistema de captura de naves, que posiciona plataformas onde deseja-se pousar." },
+    bar       = { description = "Como a maioria das estruturas artificiais em Moni, os bares são submersos, protegidos da radiação e da atmosfera fina da superfície. Você sente como se fosse uma criatura em um aquário invertido."},
+    bank      = { description = "O Banco Galático se adaptou ao ambiente aquático de Moni por meio de agências móveis submarinas. É possível solicitar uma agência na sua localização utilizando o aplicativo móvel do banco."},
+    trade     = {}
+  },
+  market = {
+  capacity = 20000,
+  industries = { ["Water Plant"] = 3, ["Sulfur Vents"] = 1},  -- data/industries.lua
+  stock = {},
+  },
+  },
+["Muni"] = {
+  name = "Muni",
+  description = "Muni é o menor planeta do sistema de Breath. A vida aqui é impossível, e o planetóide serve apenas como ponto turístico por conta de seus vulcões incrivelmente ativos.",
+  --x = -2000,
+  --y = 0,
+  orbitRadius = 3000,
+  orbitAngle  = 1,
+  orbitSpeed  = 0.015,
+  radius = 150,
+  type = "planet",
+  color = {0.9,0.1,0.0,1},
+  buttons = {
+    spaceport = { description = "Um pequeno porto espacial resiste às intempéries da superfície de Muni, precisando ser reconstruído a cada dois anos por conta das erupções e terremotos." },
+  },
+  },
+
+["Sangha"] = {
+  name = "Sangha",
+  description = "A Sangha da atualidade não é a mesma que deu à luz os Bhikkhus, o planeta original foi destruído pela movimentação errática e imprevisível do sistema estelar de três estrelas. Depois de se espalharem pela galáxia os Bhikkhus retornaram ao Olho e reconstruíram seu planeta natal na forma de uma gigantesca fortaleza de metal derretido, fora da influência destrutiva das três estrelas no centro do sistema.",
+  --x = -2000,
+  --y = 0,
+  orbitRadius = 6000,
+  orbitAngle  = 1,
+  orbitSpeed  = 0.01,
+  radius = 150,
+  type = "planet",
+  color = {0.5,0.4,0.5,1},
+  buttons = {
+    spaceport = { description = "Para adentrar o porto espacial de Sangha uma nave deve atravessar diretamente a camada de metal derretido que envolve a fortaleza, dentro da camada é possível enxergar diversas docas autônomas que recebem e guardam os veículos espaciais." },
+    bar = { description = "Os bares na Sangha são limpos e arrumados, a calmaria característica dos Bhikkhus contagia os visitantes e permite a manutenção de espaços tranquilos para bebedeiras, conversas e boa comida."},
+    trade = {},
+    shipyard  = {},
+  },
+  shipyard = {
+    stock = {
+    "PP-2340","GHM-1","O-lopa LTV-1","GMT-1","BS Ashura"
+    },
+  },
+  market = {
+    capacity = 30000,
+    industries = { ["Water Plant"] = 1, ["Phosphorus Extractor"] = 2, ["Steel Mill"] = 1, ["Solar Array"] = 1, ["Smelter"] = 1, ["Pilgrim Hub"] = 3},  -- data/industries.lua
+    stock = {},
+  },
+},
+
+["Sing"] = {
+  name = "Sing",
+  description = "Sing é um planeta pequeno e vibrante do sistema Song. A cultura nativa do planeta mesclou-se perfeitamente com o jeito de ser dos Bhikkhus após a chegada dos visitantes, dando origem a um sistema que importa recursos de consumo e exporta arte.",
+  --x = -2000,
+  --y = 0,
+  orbitRadius = 2000,
+  orbitAngle  = 1,
+  orbitSpeed  = 0.04,
+  radius = 150,
+  type = "planet",
+  color = {0.6,0.7,0.2,1},
+  buttons = {
+    spaceport = { description = "Sing tem apenas um porto espacial, mas é um dos maiores de toda a galáxia. As docas e áreas de pouso são separadas da área de espera e convivência, que está sempre enfeitada com alguma instalação artística local." },
+    bar = { description = "Sing possui diversos bares, repletos de dança e música, além da usual bebida e comida. Muitas vezes a animação dos bares se estendem às ruas, o que faz alguns pontos da cidade parecerem estar sempre passando por algum período comemorativo."},
+    trade = {},
+  },
+  market = {
+    capacity = 40000,
+    industries = { ["Luxury Colony"] = 2, ["Pilgrim Hub"] = 1, ["Textile Mill"] = 1, ["Cocaine Lab"] = 1, ["Hemp Greenhouse"] = 3},  -- data/industries.lua
+    stock = {},
+  },
+  },
 }

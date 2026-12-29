@@ -124,7 +124,7 @@ return {
         ["Pirate"] = 1.5
       },
       categoryWeights = {
-        faction = { ["Ballestra"] = 1.5 },
+        faction = { ["Ballestra"] = 1.5 , ["Fluturian"] = 2 },
       },
       variance = 50,
     },
@@ -163,7 +163,7 @@ return {
         ["Taxi"] = 2.2,
       },
       categoryWeights = {
-        faction = { ["Ballestra"] = 0.5, ["Bhikku"] = 1.0},
+        faction = { ["Ballestra"] = 0.5, ["Bhikku"] = 1.0, ["Lilian"] = 1.5},
       },
       variance = 50,
     },
@@ -181,28 +181,100 @@ return {
     },
     wormholes    = {
       { name = "To Flag's Peak", x=WEST.x, y=WEST.y, toSystem = 4},
-      --{ name = "To Breath", x=EAST.x, y=EAST.y, toSystem = 5},
+      { name = "To Breath", x=EAST.x, y=EAST.y, toSystem = 6},
     },
   },
-
+  [6] ={
+    name         = "Breath",
+    -- A leste de Passage, no braço dos Noobi, a caminho do núcleo
+    mapX         = 215,
+    mapY         = 517,
+    starX        = 0,
+    starY        = 0,
+    starMass     = 70000,
+    starColor    = {1,0.8,0.2,1},
+    population = {
+      weights = {
+        ["Hauler"] = 2.2,
+      },
+      categoryWeights = {
+        faction = { ["Ballestra"] = 0.2, ["Bhikku"] = 1.5},
+      },
+      variance = 20,
+    },
+    asteroidCount=60,
+    asteroidOres = {
+      {item="Silicon", min=0, max=4},
+      {item="Carbon", min=4,max=15},
+      {item="Water", min=3, max=8},
+      {item="Silver Ore", min=4, max=8},
+      {item="Gold Ore", min=1, max=3},
+    },
+    landables    = {
+      "Mini",
+      "Moni",
+      "Muni",
+    },
+    wormholes    = {
+      { name = "To Passage", x=WEST.x, y=WEST.y, toSystem = 5},
+      { name = "To Song", x=NORTH.x, y=NORTH.y, toSystem = 8},
+      -- Bee Hive (sistema 9) ainda não existe; descomentar quando for criado
+      --{ name = "To Bee Hive", x=SOUTH.x, y=SOUTH.y, toSystem = 9},
+      { name = "To The Eye", x=EAST.x, y=EAST.y, toSystem = 7},
+    },
+  },
   -- O Olho: o sistema mais próximo do núcleo, onde surgiram os Bhikkhus.
-  -- Só o registro, para o mapa; o conteúdo vem depois.
-  [6] = {
+  -- O id 7 é usado em data/starts.lua (known_systems do Peregrino Perdido) e
+  -- em data/missions.lua (missão "Chegar ao Olho").
+  [7] = {
     name         = "The Eye",
     mapX         = 42,
     mapY         = -28,
     starX        = 0,
     starY        = 0,
     starMass     = 80000,
-    starColor    = {1,1,1},
+    starColor    = {1,1,1,1},
     population = {
-      weights = {},
-      categoryWeights = {},
+      weights = {}, categoryWeights = { faction = { ["Bhikku"] = 2 } },
       variance = 20,
     },
     asteroidCount= 0,
     asteroidOres = {},
-    landables    = {},
-    wormholes    = {},
+    landables    = {
+      "Sangha",
+    },
+    wormholes    = {
+      { name = "To Breath", x=WEST.x, y=WEST.y, toSystem = 6},
+    },
+  },
+  [8] = {
+    name         = "Song",
+    -- Ao norte de Breath, seguindo o braço para o núcleo
+    mapX         = 346,
+    mapY         = 288,
+    starX        = 1000,
+    starY        = 3000,
+    starMass     = 80000,
+    starColor    = {0.9,0.3,0.1,1},
+    population = {
+      weights = {},
+      categoryWeights = {
+        faction = { ["Bhikku"] = 2.5, ["Sing"] = 1},
+      },
+      variance = 20,
+    },
+    asteroidCount= 5,
+    asteroidOres = {
+      {item="Carbon", min=3,max=10},
+      {item="Debris", min=4, max=10},
+      {item="Water", min=2, max=15},
+    },
+    landables    = {
+      "Sing",
+    },
+    wormholes    = {
+      { name = "To Breath", x=SOUTH.x, y=SOUTH.y, toSystem = 6},
+    },
   },
 }
+
