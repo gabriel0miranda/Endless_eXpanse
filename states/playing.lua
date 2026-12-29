@@ -161,7 +161,7 @@ function Playing.update(dt)
   end
 
   config.TargetingSystem.update(playerFlagShip,dt)
-  config.Simulation.advance(dt, simulationStep)
+  local steps = config.Simulation.advance(dt, simulationStep)
 
   -- Missões com prazo vencido falham em voo; o aviso vai para o feed
   for _, msg in ipairs(config.Missions.checkDeadlines(config.Calendar.now())) do
@@ -174,7 +174,9 @@ function Playing.update(dt)
   end
   -- config.Camera follow
   config.Camera:follow(playerFlagShip.rigidbody.body:getX(), playerFlagShip.rigidbody.body:getY())
-  config.Camera:update(dt)
+  -- A câmera anda com o tempo que o mundo andou neste frame; com o dt do
+  -- frame, ela se movia em frames sem passo e a nave tremia na tela.
+  config.Camera:update(steps * config.Simulation.STEP)
 
   -- Landing check
   for _, l in ipairs(config.Entities.getByTag("landable")) do
