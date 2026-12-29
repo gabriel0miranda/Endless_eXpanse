@@ -231,8 +231,10 @@ end
 -- Input
 -- ─────────────────────────────────────────
 
+-- A tecla do mapa (ui_map) é tratada pelo estado playing, que alterna a
+-- janela; tratá-la aqui também fechava e reabria o mapa no mesmo frame.
 function MapUI.keypressed(key)
-  if config.Input.state.ui_cancel or key == "escape" or key == "m" then
+  if config.Input.state.ui_cancel or key == "escape" then
     MapUI.close()
     if config.Input.consume then config.Input.consume("ui_cancel") end
   end
@@ -251,8 +253,17 @@ function MapUI.mousepressed(mx, my, button)
   -- Chips de filtro
   for _, chip in ipairs(chipRects) do
     if mx >= chip.x and mx <= chip.x + chip.w and my >= chip.y and my <= chip.y + chip.h then
+      -- "Todos" liga tudo, ou desliga tudo se já estava tudo ligado.
+      -- Com tudo ligado, clicar num filtro mostra só ele; depois disso, cada
+      -- clique liga ou desliga o filtro clicado.
+      local allActive = true
+      for _, tag in ipairs(MAP_TAGS) do
+        if not activeFilters[tag] then allActive = false end
+      end
       if chip.tag == "__all__" then
-        for _, tag in ipairs(MAP_TAGS) do activeFilters[tag] = true end
+        for _, tag in ipairs(MAP_TAGS) do activeFilters[tag] = not allActive end
+      elseif allActive then
+        for _, tag in ipairs(MAP_TAGS) do activeFilters[tag] = (tag == chip.tag) end
       else
         activeFilters[chip.tag] = not activeFilters[chip.tag]
       end
