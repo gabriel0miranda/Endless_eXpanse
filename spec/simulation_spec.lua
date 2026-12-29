@@ -24,6 +24,27 @@ describe("Simulation", function()
     end
   end)
 
+  it("com encaixe no vsync, o dt oscilante de 60 Hz roda sempre um passo", function()
+    Simulation.vsyncSnap = true
+    -- oscilação medida no jogo: frames entre 12,5 e 19,7 ms
+    local dts = { 0.0163, 0.0190, 0.0147, 0.0180, 0.0125, 0.0197, 0.0150, 0.0187 }
+    for i = 1, 600 do
+      assert.are.equal(1, (countSteps(dts[(i - 1) % #dts + 1])))
+    end
+    -- frame perdido no vsync (dois períodos): dois passos
+    assert.are.equal(2, (countSteps(0.0335)))
+  end)
+
+  it("sem encaixe, a mesma oscilação roda 0 ou 2 passos em alguns frames", function()
+    Simulation.vsyncSnap = false
+    local irregulares = 0
+    local dts = { 0.0163, 0.0190, 0.0147, 0.0180, 0.0125, 0.0197, 0.0150, 0.0187 }
+    for i = 1, 80 do
+      if countSteps(dts[(i - 1) % #dts + 1]) ~= 1 then irregulares = irregulares + 1 end
+    end
+    assert.is_true(irregulares > 0)
+  end)
+
   it("transforma um frame lento em vários passos do mesmo tamanho", function()
     local n, dts = countSteps(0.05)
     assert.are.equal(3, n)
